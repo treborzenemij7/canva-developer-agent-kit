@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+.canva-pkce.tmp.json
 
 # Node.js
 node_modules/
